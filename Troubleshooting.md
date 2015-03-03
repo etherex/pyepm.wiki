@@ -1,0 +1,1 @@
+* If pyepm is stuck on waiting for transaction, and the transaction has already been mined into a block, check your ~/.pyepm config that the (coinbase) address is correct.
